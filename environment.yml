@@ -1,0 +1,18 @@
+name: grarag-py310
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - faiss-cpu>=1.8,<2
+  - numpy>=1.26,<3
+  - pandas>=2.2,<3
+  - matplotlib>=3.8,<4
+  - pyyaml>=6.0,<7
+  - networkx>=3.2,<4
+  - pip:
+      - openai>=1.51,<2
+      - transformers>=4.44,<5
+      - sentence-transformers>=3.0,<4
+      - torch>=2.3,<3
+      - pytest>=8.3,<9

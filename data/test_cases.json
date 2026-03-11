@@ -1,0 +1,12 @@
+{
+  "case_01": {"input_herbs": {"黄芪": 500, "当归": 2}, "expected_output": {"黄芪": 30, "当归": 10}, "hallucination_type": "混合", "reference_prescription": "当归补血汤"},
+  "case_02": {"input_herbs": {"党参": 1, "白术": 40, "茯苓": 2, "甘草": 30}, "expected_output": {"党参": 10, "白术": 10, "茯苓": 10, "甘草": 5}, "hallucination_type": "混合", "reference_prescription": "四君子汤"},
+  "case_03": {"input_herbs": {"熟地黄": 60, "当归": 1, "白芍": 2, "川芎": 40}, "expected_output": {"熟地黄": 12, "当归": 10, "白芍": 10, "川芎": 6}, "hallucination_type": "混合", "reference_prescription": "四物汤"},
+  "case_04": {"input_herbs": {"人参": 0.5, "麦冬": 50, "五味子": 0.2}, "expected_output": {"人参": 6, "麦冬": 10, "五味子": 4}, "hallucination_type": "混合", "reference_prescription": "生脉散"},
+  "case_05": {"input_herbs": {"半夏": 1, "陈皮": 30, "茯苓": 50, "甘草": 0.5, "生姜": 0.5}, "expected_output": {"半夏": 9, "陈皮": 6, "茯苓": 9, "甘草": 3, "生姜": 6}, "hallucination_type": "混合", "reference_prescription": "二陈汤"},
+  "case_06": {"input_herbs": {"柴胡": 0.5, "半夏": 30, "人参": 20, "甘草": 0.1, "生姜": 20, "大枣": 1}, "expected_output": {"柴胡": 10, "半夏": 9, "人参": 6, "甘草": 3, "生姜": 6, "大枣": 10}, "hallucination_type": "混合", "reference_prescription": "小柴胡汤"},
+  "case_07": {"input_herbs": {"黄芪": 3, "白术": 1, "防风": 40}, "expected_output": {"黄芪": 15, "白术": 10, "防风": 6}, "hallucination_type": "混合", "reference_prescription": "玉屏风散"},
+  "case_08": {"input_herbs": {"当归": 100, "白芍": 1, "甘草": 20, "桂枝": 0.5, "细辛": 10, "大枣": 1}, "expected_output": {"当归": 10, "白芍": 10, "甘草": 6, "桂枝": 9, "细辛": 3, "大枣": 10}, "hallucination_type": "混合", "reference_prescription": "当归四逆汤"},
+  "case_09": {"input_herbs": {"柴胡": 50, "陈皮": 1, "川芎": 1, "白芍": 1, "甘草": 20, "香附": 1, "枳壳": 30}, "expected_output": {"柴胡": 6, "陈皮": 6, "川芎": 6, "白芍": 10, "甘草": 3, "香附": 10, "枳壳": 6}, "hallucination_type": "混合", "reference_prescription": "柴胡疏肝散"},
+  "case_10": {"input_herbs": {"熟地黄": 1, "山药": 80, "山茱萸": 1, "泽泻": 1, "茯苓": 1, "牡丹皮": 30}, "expected_output": {"熟地黄": 12, "山药": 12, "山茱萸": 9, "泽泻": 9, "茯苓": 9, "牡丹皮": 9}, "hallucination_type": "混合", "reference_prescription": "六味地黄丸"}
+}
